@@ -20,6 +20,6 @@
 ---
 include:
   - board: nice_nano_v2
-    shield: corne_left
+    shield: room46_left
   - board: nice_nano_v2
-    shield: corne_right
+    shield: room46_right
